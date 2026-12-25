@@ -3,14 +3,13 @@
 <p>
 <img align="right" width="100%" src="card/01.svg" alt="$ whoami Yiğit Arda, software engineering student at OSTIM Tech, Ankara. Learning embedded systems, building open-source tools. $ ls projects/">
 <a href="https://github.com/yigitardakidiman/gitfetch-readme-generator"><img align="right" width="100%" src="card/02.svg" alt="GitFetch: README cards like the one above"></a>
-<a href="https://gitfetch.kidiman.com/"><img align="right" width="100%" src="card/03.svg" alt="GitFetch Studio: make your own card in the browser"></a>
-<a href="https://github.com/yigitardakidiman/esp32c3-homekit-rgb"><img align="right" width="100%" src="card/04.svg" alt="ESP32-C3 HomeKit RGB: an Apple Home RGB LED, no hub needed"></a>
-<a href="https://github.com/yigitardakidiman/embedded-systems-lab"><img align="right" width="100%" src="card/05.svg" alt="Embedded Systems Lab: hands-on projects, starting with ESP-IDF"></a>
-<a href="https://github.com/yigitardakidiman/embedded-systems-101"><img align="right" width="100%" src="card/06.svg" alt="Embedded Systems 101: notes in Turkish, logic gates to RTOS"></a>
-<img align="right" width="100%" src="card/07.svg" alt="$ cat contact.txt">
-<a href="https://www.kidiman.com/"><img align="right" width="100%" src="card/08.svg" alt="Website: kidiman.com"></a>
-<a href="https://www.linkedin.com/in/yigitardakidiman/"><img align="right" width="100%" src="card/09.svg" alt="LinkedIn: in/yigitardakidiman"></a>
-<a href="mailto:yigitardakidiman@gmail.com"><img align="right" width="100%" src="card/10.svg" alt="Email: yigitardakidiman@gmail.com"></a>
-<img align="right" width="100%" src="card/11.svg" alt="">
+<a href="https://github.com/yigitardakidiman/esp32c3-homekit-rgb"><img align="right" width="100%" src="card/03.svg" alt="ESP32-C3 HomeKit RGB: an Apple Home RGB LED, no hub needed"></a>
+<a href="https://github.com/yigitardakidiman/embedded-systems-lab"><img align="right" width="100%" src="card/04.svg" alt="Embedded Systems Lab: hands-on projects, starting with ESP-IDF"></a>
+<a href="https://github.com/yigitardakidiman/embedded-systems-101"><img align="right" width="100%" src="card/05.svg" alt="Embedded Systems 101: notes in Turkish, logic gates to RTOS"></a>
+<img align="right" width="100%" src="card/06.svg" alt="$ cat contact.txt">
+<a href="https://www.kidiman.com/"><img align="right" width="100%" src="card/07.svg" alt="Website: kidiman.com"></a>
+<a href="https://www.linkedin.com/in/yigitardakidiman/"><img align="right" width="100%" src="card/08.svg" alt="LinkedIn: in/yigitardakidiman"></a>
+<a href="mailto:yigitardakidiman@gmail.com"><img align="right" width="100%" src="card/09.svg" alt="Email: yigitardakidiman@gmail.com"></a>
+<img align="right" width="100%" src="card/10.svg" alt="">
 </p>
 <br clear="all">
