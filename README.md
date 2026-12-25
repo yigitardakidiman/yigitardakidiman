@@ -4,10 +4,10 @@ Hi, I'm Yiğit Arda. I study software engineering at OSTIM Technical University 
 
 ### Things I've built
 
-- **[GitFetch](https://github.com/yigitardakidiman/gitfetch-readme-generator)**: the terminal-style card above, for any GitHub profile. [Try it](https://gitfetch.kidiman.com/)
-- **[ESP32-C3 HomeKit RGB](https://github.com/yigitardakidiman/esp32c3-homekit-rgb)**: an RGB LED you control from Apple Home, with no bridge or hub
-- **[Embedded Systems Lab](https://github.com/yigitardakidiman/embedded-systems-lab)**: my hands-on projects, starting with ESP-IDF
-- **[Embedded Systems 101](https://github.com/yigitardakidiman/embedded-systems-101)**: my reference notes in Turkish, from logic gates to RTOS
+<p><a href="https://github.com/yigitardakidiman/gitfetch-readme-generator"><img src="https://gitfetch.kidiman.com/api/badge?label=GitFetch+README+Cards&amp;theme=cyberpunk" alt="GitFetch README Cards" align="middle" /></a>&nbsp; the terminal-style card above, for any GitHub profile. <a href="https://gitfetch.kidiman.com/">Try it</a></p>
+<p><a href="https://github.com/yigitardakidiman/esp32c3-homekit-rgb"><img src="https://gitfetch.kidiman.com/api/badge?label=ESP32-C3+HomeKit+RGB&amp;theme=cyberpunk" alt="ESP32-C3 HomeKit RGB" align="middle" /></a>&nbsp; an RGB LED you control from Apple Home, with no bridge or hub</p>
+<p><a href="https://github.com/yigitardakidiman/embedded-systems-lab"><img src="https://gitfetch.kidiman.com/api/badge?label=Embedded+Systems+Lab&amp;theme=cyberpunk" alt="Embedded Systems Lab" align="middle" /></a>&nbsp; my hands-on projects, starting with ESP-IDF</p>
+<p><a href="https://github.com/yigitardakidiman/embedded-systems-101"><img src="https://gitfetch.kidiman.com/api/badge?label=Embedded+Systems+101&amp;theme=cyberpunk" alt="Embedded Systems 101" align="middle" /></a>&nbsp; my reference notes in Turkish, from logic gates to RTOS</p>
 
 <p align="center">
   <a href="https://www.kidiman.com/"><img src="https://img.shields.io/badge/kidiman.com-FF2E88?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kidiman.com" /></a>
