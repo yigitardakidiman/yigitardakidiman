@@ -9,4 +9,8 @@ Hi, I'm Yiğit Arda. I study software engineering at OSTIM Technical University 
 - **[Embedded Systems Lab](https://github.com/yigitardakidiman/embedded-systems-lab)**: my hands-on projects, starting with ESP-IDF
 - **[Embedded Systems 101](https://github.com/yigitardakidiman/embedded-systems-101)**: my reference notes in Turkish, from logic gates to RTOS
 
-**Reach me:** [kidiman.com](https://www.kidiman.com/) · [LinkedIn](https://www.linkedin.com/in/yigitardakidiman/) · [Email](mailto:yigitardakidiman@gmail.com)
+<p align="center">
+  <a href="https://www.kidiman.com/"><img src="https://img.shields.io/badge/kidiman.com-FF2E88?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kidiman.com" /></a>
+  <a href="https://www.linkedin.com/in/yigitardakidiman/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5Ljc1aDRWMjFIM3pNOS41IDkuNzVoMy44djEuNTVoLjA1Yy41My0uOTUgMS44My0xLjk1IDMuNzUtMS45NSA0IDAgNC43NSAyLjUgNC43NSA1LjhWMjFoLTR2LTUuMmMwLTEuMjUgMC0yLjg1LTEuNzUtMi44NXMtMiAxLjM1LTIgMi43NVYyMWgtNHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yigitardakidiman@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
