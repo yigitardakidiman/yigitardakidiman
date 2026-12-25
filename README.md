@@ -1,16 +1,18 @@
 <img src="https://gitfetch.kidiman.com/api/svg?user=yigitardakidiman&theme=cyberpunk&cursor=true&typewriter=true&asciiWidth=140&edgeSharpen=0&contrast=1.7&fontSize=5&config=eyJmaWVsZHMiOlt7ImtleSI6Ik9TIiwidmFsdWUiOiJXaW5kb3dzIDExIn0seyJrZXkiOiJIb3N0IiwidmFsdWUiOiJGcmVlbGFuY2UgLyBPcGVuIFNvdXJjZSJ9LHsia2V5IjoiS2VybmVsIiwidmFsdWUiOiJqdXN0IGEgc29mdHdhcmUgZW5naW5lZXJpbmcgc3R1ZGVudCJ9LHsia2V5IjoiSURFIiwidmFsdWUiOiJWU0NvZGUifSx7ImtleSI6IkFJIiwidmFsdWUiOiJDbGF1ZGUsIEFudGlncmF2aXR5In0seyJrZXkiOiIiLCJ2YWx1ZSI6IiJ9LHsia2V5IjoiTGFuZ3VhZ2VzLlByb2dyYW1taW5nIiwidmFsdWUiOiJKYXZhU2NyaXB0LCBDLCBQeXRob24sIFR5cGVTY3JpcHQifSx7ImtleSI6Ikxhbmd1YWdlcy5Db21wdXRlciIsInZhbHVlIjoiSFRNTCwgQ1NTLCBKU09OLCBTUUwifSx7ImtleSI6Ikxhbmd1YWdlcy5SZWFsIiwidmFsdWUiOiJFbmdsaXNoLCBUdXJraXNoIn0seyJrZXkiOiIiLCJ2YWx1ZSI6IiJ9LHsia2V5IjoiSG9iYmllcy5Tb2Z0d2FyZSIsInZhbHVlIjoiT3BlbiBTb3VyY2UsIEVtYmVkZGVkLCBXZWIgRGV2In0seyJrZXkiOiIiLCJ2YWx1ZSI6IiJ9LHsia2V5IjoiU0VDVElPTjogQ29udGFjdCIsInZhbHVlIjoiQ29udGFjdCJ9LHsia2V5IjoiRW1haWwiLCJ2YWx1ZSI6InlpZ2l0YXJkYWtpZGltYW5AZ21haWwuY29tIn0seyJrZXkiOiJXZWJzaXRlIiwidmFsdWUiOiJodHRwczovL3d3dy5raWRpbWFuLmNvbS8ifSx7ImtleSI6IkxpbmtlZEluIiwidmFsdWUiOiIvaW4veWlnaXRhcmRha2lkaW1hbiJ9LHsia2V5IjoiSW5zdGFncmFtIiwidmFsdWUiOiJAY29kZXdpdGhraWRpbWFuIn0seyJrZXkiOiJMb2NhdGlvbiIsInZhbHVlIjoiRWFydGgifV0sImhlYWRlclRpdGxlIjoieWlnaXRhcmRha2lkaW1hbkBnaXRodWIiLCJoZWFkZXJTZXBhcmF0b3IiOiItLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSIsImN1c3RvbVRoZW1lIjpudWxsfQ" alt="Terminal-style profile card for Yiğit Arda" />
 
-Hi, I'm Yiğit Arda. I study software engineering at OSTIM Technical University in Ankara. Outside of class I'm learning embedded systems and building open-source tools.
+<pre>
+<b>$ whoami</b>
+Yiğit Arda, software engineering student at OSTIM Tech, Ankara.
+Learning embedded systems, building open-source tools.
 
-### Things I've built
+<b>$ ls projects/</b>
+<a href="https://github.com/yigitardakidiman/gitfetch-readme-generator">GitFetch</a> ............... README cards like the one above (<a href="https://gitfetch.kidiman.com/">try it</a>)
+<a href="https://github.com/yigitardakidiman/esp32c3-homekit-rgb">ESP32-C3 HomeKit RGB</a> ... an Apple Home RGB LED, no hub needed
+<a href="https://github.com/yigitardakidiman/embedded-systems-lab">Embedded Systems Lab</a> ... hands-on projects, starting with ESP-IDF
+<a href="https://github.com/yigitardakidiman/embedded-systems-101">Embedded Systems 101</a> ... notes in Turkish, logic gates to RTOS
 
-<p><a href="https://github.com/yigitardakidiman/gitfetch-readme-generator"><img src="https://gitfetch.kidiman.com/api/badge?label=GitFetch+README+Cards&amp;theme=cyberpunk" alt="GitFetch README Cards" align="middle" /></a>&nbsp; the terminal-style card above, for any GitHub profile. <a href="https://gitfetch.kidiman.com/">Try it</a></p>
-<p><a href="https://github.com/yigitardakidiman/esp32c3-homekit-rgb"><img src="https://gitfetch.kidiman.com/api/badge?label=ESP32-C3+HomeKit+RGB&amp;theme=cyberpunk" alt="ESP32-C3 HomeKit RGB" align="middle" /></a>&nbsp; an RGB LED you control from Apple Home, with no bridge or hub</p>
-<p><a href="https://github.com/yigitardakidiman/embedded-systems-lab"><img src="https://gitfetch.kidiman.com/api/badge?label=Embedded+Systems+Lab&amp;theme=cyberpunk" alt="Embedded Systems Lab" align="middle" /></a>&nbsp; my hands-on projects, starting with ESP-IDF</p>
-<p><a href="https://github.com/yigitardakidiman/embedded-systems-101"><img src="https://gitfetch.kidiman.com/api/badge?label=Embedded+Systems+101&amp;theme=cyberpunk" alt="Embedded Systems 101" align="middle" /></a>&nbsp; my reference notes in Turkish, from logic gates to RTOS</p>
-
-<p align="center">
-  <a href="https://www.kidiman.com/"><img src="https://img.shields.io/badge/kidiman.com-FF2E88?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kidiman.com" /></a>
-  <a href="https://www.linkedin.com/in/yigitardakidiman/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5Ljc1aDRWMjFIM3pNOS41IDkuNzVoMy44djEuNTVoLjA1Yy41My0uOTUgMS44My0xLjk1IDMuNzUtMS45NSA0IDAgNC43NSAyLjUgNC43NSA1LjhWMjFoLTR2LTUuMmMwLTEuMjUgMC0yLjg1LTEuNzUtMi44NXMtMiAxLjM1LTIgMi43NVYyMWgtNHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yigitardakidiman@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<b>$ cat contact.txt</b>
+Website ................ <a href="https://www.kidiman.com/">kidiman.com</a>
+LinkedIn ............... <a href="https://www.linkedin.com/in/yigitardakidiman/">in/yigitardakidiman</a>
+Email .................. <a href="mailto:yigitardakidiman@gmail.com">yigitardakidiman@gmail.com</a>
+</pre>
